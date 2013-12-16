@@ -1,11 +1,7 @@
 Welcome to the ninja wiki!
 
-Some random ideas for the the hackathon.
-* improved router with support for strongly typed controller methods
-* own ninja:run command that starts netty and takes care of reloading
-* better reloading => to prevent out of memory exceptions
-* finish ninja-casino user management
-* add full app engine support including fast reloads
-* improve filter documentation => with example of recursive filter that filters after the controller
-* maven archetype for simple ninja project
-* maven archetype for chained gwt ninja project sharing pojos
+All general documentation is at http://www.ninjaframework.org. (If you want to modify that documentation please edit files at https://github.com/ninjaframework/ninja/tree/develop/ninja-core/src/site/markdown
+
+Apart from that this wiki contains thoughts about:
+
+* Techempower Framework Round 9 (Jan 2014)
