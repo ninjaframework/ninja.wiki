@@ -9,13 +9,19 @@ In any case. It is awesome that Techempower funds the benchmark! It is equally a
 
 The current goal is to improve the performance of Ninja and the tests for Round 9 (until End of January 2014).
 
-## Todos:
+## TODO
 
- * Add testcases to improve stuff locally (DONE)
- * Make sure html rendering runs in production mode (FIXED in 2.4.0)
- * Add Afterburner to Json pojo mapper to improve performance (FIXED in 2.4.0)
  * Make ninja-standlone work with benchmark
  * Improve multiple update (currently no batch updates afaic)
+
+# DONE
+
+ * Add testcases to techempower projects to make development simpler (DONE)
+ * Make sure html rendering runs in production mode (FIXED in 2.4.0)
+ * Add Afterburner to Json pojo mapper to improve performance (FIXED in 2.4.0)
+ * Make sure all streams are properly closed and use correct stream... (FIXED in 2.4.0)
+
+ 
 
 
 ## Information items
