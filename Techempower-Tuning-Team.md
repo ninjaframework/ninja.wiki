@@ -1,4 +1,4 @@
-# Some random thoughts about the Techempower Benchmark
+In short: This is the site were we coordinate efforts to improve the performance of Ninja in regard to the TechEmpower benchmark.
 
 ## Intro
 
