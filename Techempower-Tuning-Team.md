@@ -26,7 +26,7 @@ The current goal is to improve the performance of Ninja and the tests for Round 
 
 ## Information items
 
- * The initial pull request of kpatcha (with comments from Techempower team) is here: https://github.com/TechEmpower/FrameworkBenchmarks/pull/512
+ * The initial pull request of kpacha (with comments from Techempower team) is here: https://github.com/TechEmpower/FrameworkBenchmarks/pull/512
  * Raphael started to improve the Benchmark here: (we can move that anywhere... it's just a sketch): https://github.com/raphaelbauer/FrameworkBenchmarks
  * Let's discuss on the mailing list: https://groups.google.com/forum/#!forum/ninja-framework
 
