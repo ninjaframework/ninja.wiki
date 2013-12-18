@@ -13,6 +13,7 @@ The current goal is to improve the performance of Ninja and the tests for Round 
 
  * Make ninja-standlone work with benchmark
  * Improve multiple update (currently no batch updates afaic)
+ * Replace @Transactional with unit-of-work (https://gist.github.com/raphaelbauer/8029616)
 
 # DONE
 
