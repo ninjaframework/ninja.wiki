@@ -1,1 +1,0 @@
-All general documentation is at http://www.ninjaframework.org. (If you want to modify that documentation please edit files at https://github.com/ninjaframework/ninja/tree/develop/ninja-core/src/site/markdown).
